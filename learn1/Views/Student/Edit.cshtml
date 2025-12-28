@@ -1,0 +1,7 @@
+﻿@model StudentModel
+
+<form method="post">
+    <input asp-for="Id" value="@Model.Id" hidden="hidden" />
+    <input asp-for="Name" placeholder="name" value="@Model.Name" />
+    <button type="submit">Submit</button>
+</form>
